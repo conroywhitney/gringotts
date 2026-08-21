@@ -1,3 +1,5 @@
+
+
 Gringotts: 2FA Phone Verification Engine for Rails
 ------
 
@@ -105,7 +107,7 @@ Installation
       enabled: false
 
 
-**5. Add Gringotts stylesheets** to `app/assets/javascripts/application.js`
+**5. Add Gringotts stylesheets** to `app/assets/stylesheets/application.css`
 
 *Note: recommened before your `*= require_tree .` so you can override certain styles if you want*
 
@@ -196,7 +198,7 @@ Contributing
 Special Thanks To
 -----
 
-* [@troyd](https://twitter.com/troyd) for conceptual feedback in the early stages and consistent encouragement to get my ass in gear.
+* [@troyd](https://twitter.com/troyd) for conceptual feedback in the early stages and consistent encouragement to get my ass to get my ass in gear.
 
 * Abhishek for philosophical discussions about motivation and the lack there-of. "Don't think. Just do it."
 
